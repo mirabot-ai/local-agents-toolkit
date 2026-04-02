@@ -1,0 +1,25 @@
+# Generated outputs
+*.draft.txt
+*.audit.txt
+*.round*.draft.txt
+*.round*.audit.txt
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+.idea/
+.vscode/

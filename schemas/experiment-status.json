@@ -1,0 +1,10 @@
+{
+  "experiment": "string",
+  "status": "string",
+  "key_findings": ["string"],
+  "issues": ["string"],
+  "deliverables": ["string"],
+  "people": ["string"],
+  "recommendation_needed": "string|null",
+  "next_steps": ["string"]
+}

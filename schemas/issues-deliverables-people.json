@@ -1,0 +1,7 @@
+{
+  "issues": ["string"],
+  "deliverables": ["string"],
+  "people": ["string"],
+  "deadlines": ["string"],
+  "open_questions": ["string"]
+}

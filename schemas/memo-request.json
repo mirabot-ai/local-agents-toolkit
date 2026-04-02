@@ -1,0 +1,8 @@
+{
+  "requester": "string",
+  "deliverable": "string",
+  "purpose": "string",
+  "deadline": "string|null",
+  "inputs_needed": ["string"],
+  "audience": "string|null"
+}

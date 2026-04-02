@@ -1,0 +1,14 @@
+{
+  "meeting_topic": "string",
+  "date_reference": "string",
+  "people": ["string"],
+  "decisions": ["string"],
+  "action_items": [
+    {
+      "task": "string",
+      "owner": "string|null",
+      "deadline": "string|null"
+    }
+  ],
+  "risks_or_blockers": ["string"]
+}
